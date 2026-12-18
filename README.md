@@ -299,6 +299,7 @@ Real-time digital signal analyzer. FSK, PSK, ASK demodulation. Cyclostationary a
 - [OpenCPN](https://opencpn.org/) — Open-source chart plotter for AIS visualization
 - [SDRAngel AIS Plugin](https://github.com/f4exb/sdrangel/blob/master/plugins/feature/ais/readme.md)
 - [ShipXplorer](https://www.shipxplorer.com/) — Live commercial vessel tracker
+- [AISMesh](https://aismesh.com/) — Community network for AIS receiver owners. Feed your station and, once it qualifies, get the worldwide feed by API for personal, non-commercial use.
 
 **Blog/Project:** [AIS Spoofing and Maritime Cybersecurity](https://www.c4isrnet.com/electronic-warfare/2019/06/10/ais-spoofing-threat/)
 
