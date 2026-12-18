@@ -699,6 +699,7 @@ satdump live noaa_apt baseband --source rtlsdr --samplerate 1200000 --frequency 
 - [WSJT-X](https://physics.princeton.edu/pulsar/k1jt/wsjtx.html) — FT8/FT4/WSPR/JT65. Decodes signals 25 dB below noise floor.
   - **Getting started:** Tune to 14.074 MHz USB, set audio to SDR output — WSJT-X decodes FT8 every 15 seconds.
 - [JS8Call](http://js8call.com/) — Keyboard-to-keyboard messaging, store-and-forward relay
+- [FT0](https://github.com/EdgeBites/ft0) — Experimental variable-cycle (1–30 s) 4-GFSK digital mode; auto-detects cycle, phase and frequency without synchronized slot time, and receives FT2/FT4/FT8 (JS8 opt-in)
 - [Winlink](https://www.winlink.org/) — Hybrid RF/internet email. Clients: `Pat`, `Winlink Express`
 - [VARA HF](https://rosmodem.wordpress.com/) — High-performance HF modem for Winlink
 - [PSK Reporter](https://pskreporter.info/) — Global reception reporting, live propagation map
