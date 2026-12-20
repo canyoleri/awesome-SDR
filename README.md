@@ -742,6 +742,7 @@ satdump live noaa_apt baseband --source rtlsdr --samplerate 1200000 --frequency 
 
 **Blog/Project:** [TPMS Decoding and Vehicle Tracking with RTL-SDR](https://www.rtl-sdr.com/rtl-sdr-tutorial-decoding-tpms-tire-pressure-monitor-sensors/)
 **Blog/Project:** [Replay Attacks on Keyless Entry Systems](https://www.rtl-sdr.com/replay-attacks-on-wireless-devices-using-rpitx-and-rtl-sdr/)
+**Blog/Project:** [rtl_433 Tutorial: Decode TPMS, Weather Stations and 433 MHz Devices with RTL-SDR](https://ocsaly.com/rtl-433-tutorial/)
 
 ---
 
